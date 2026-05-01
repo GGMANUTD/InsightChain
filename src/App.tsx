@@ -47,7 +47,7 @@ export default function App() {
     setReport(null);
 
     const manager = new AgentManager(
-      process.env.GEMINI_API_KEY || '',
+      process.env.INSIGHTCHAIN_API_KEY || '',
       (log) => setLogs(prev => [...prev, log]),
       (updatedTasks) => setTasks(updatedTasks)
     );
@@ -181,7 +181,7 @@ export default function App() {
                     disabled={!topic || isProcessing}
                     className="w-full bg-white text-black py-3 rounded-xl font-bold text-xs uppercase tracking-widest hover:bg-zinc-200 transition-all flex items-center justify-center gap-2 active:scale-[0.98]"
                   >
-                    初始化神经网络层
+                    启动专家协同
                   </button>
                 </form>
                 <div className="text-[10px] text-zinc-600 font-mono tracking-tighter uppercase">
