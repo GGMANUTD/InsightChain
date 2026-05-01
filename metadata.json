@@ -1,0 +1,6 @@
+{
+  "name": "InsightChain: 自动化深度研报系统",
+  "description": "基于多 Agent 协同的自动化行业深度研报系统，利用专用 AI 专家集群生成高质量、逻辑一致的行业分析报告。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
